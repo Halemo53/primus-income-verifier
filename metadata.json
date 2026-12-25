@@ -1,0 +1,6 @@
+{
+  "name": "Primus Income Verifier",
+  "description": "Privacy-preserving Proof of Income verification powered by Primus zkTLS. Prove salary thresholds without exposing payslips, bank statements, or credentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

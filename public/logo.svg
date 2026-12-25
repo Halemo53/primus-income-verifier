@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" fill="none">
+  <g transform="translate(4, 4)">
+    <rect x="1.5" y="1.5" width="37" height="37" rx="9.5" fill="#0A0A0A" stroke="#F97316" stroke-width="1.75"/>
+    <rect x="9.5" y="22" width="4.5" height="9" rx="1.5" fill="#F97316" fill-opacity="0.55"/>
+    <rect x="16.5" y="16" width="4.5" height="15" rx="1.5" fill="#F97316" fill-opacity="0.8"/>
+    <rect x="23.5" y="11" width="4.5" height="20" rx="1.5" fill="#F97316"/>
+    <path d="M26.2 10.5L29.1 13.4L34.2 7.8" stroke="#FDBA74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="56" y="24" font-family="system-ui, -apple-system, 'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="600" letter-spacing="-0.02em" fill="#F5F5F5">
+    Primus <tspan fill="#F97316">Income</tspan>
+  </text>
+  <text x="56" y="38" font-family="system-ui, -apple-system, 'JetBrains Mono', monospace" font-size="9" font-weight="500" letter-spacing="0.14em" fill="#A3A3A3">
+    PROOF OF INCOME
+  </text>
+</svg>
